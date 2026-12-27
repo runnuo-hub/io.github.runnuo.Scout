@@ -1,5 +1,5 @@
 schema = 1
-id = "com.hihusky.Scout"
+id = "io.github.runnuo.Scout"
 name = "Scout"
 summary = "Monitor public sources and report changes with supporting evidence."
-developer = "com.hihusky"
+developer = "io.github.runnuo"
