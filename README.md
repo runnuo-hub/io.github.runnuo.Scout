@@ -2,12 +2,12 @@
 
 Monitor public sources and report changes with supporting evidence.
 
-This repository maintains the Nuo Hub distribution recipe for `io.github.runnuo.Scout` on Linux x86-64. Desktop identifies this package as `scout`. The publisher maintains the implementation separately.
+This repository maintains the Nuo Hub distribution recipe for `io.github.runnuo.Scout` as a portable bundle of independently versioned packages. Desktop identifies this package as `scout-suite`. The publisher maintains the implementation separately.
 
-- [Package recipe](package.toml) records the runtime ID, version, server digest and content hashes.
+- [Package recipe](package.toml) records the runtime ID, version, bundle digest and file hashes.
 - [Listing](metainfo.toml) supplies the display name, summary and developer namespace.
 - [Listing icon](icon.png) and [editable SVG](icon.svg).
-- [Nuo Hub](https://runnuo-hub.github.io/registry/) distributes approved builds. Open **Extensions** in a compatible Nuo Desktop build and search for `scout`.
+- [Nuo Hub](https://runnuo-hub.github.io/registry/) distributes approved builds. Open **Extensions** in a compatible Nuo Desktop build and search for `scout-suite`.
 
 ## Rebuild the icon
 
